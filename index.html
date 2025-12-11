@@ -1,0 +1,50 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>GIF Portfolio</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+
+<nav>
+<div class="logo">My GIF Portfolio</div>
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+<ul id="menuList">
+<li><a href="#project1" onclick="closeMenu()">Project 1</a></li>
+<li><a href="#project2" onclick="closeMenu()">Project 2</a></li>
+<li><a href="#project3" onclick="closeMenu()">Project 3</a></li>
+</ul>
+</nav>
+
+
+<section id="project1" class="project_section">
+<h2>Project 1</h2>
+<div class="gif-container">
+<img src="assets/project1.gif" alt="Project 1 GIF" />
+</div>
+</section>
+
+
+<section id="project2" class="project_section">
+<h2>Project 2</h2>
+<div class="gif-container">
+<img src="assets/project2.gif" alt="Project 2 GIF" />
+</div>
+</section>
+
+
+<section id="project3" class="project_section">
+<h2>Project 3</h2>
+<div class="gif-container">
+<img src="assets/project3.gif" alt="Project 3 GIF" />
+</div>
+</section>
+
+
+<script src="script.js"></script>
+</body>
+</html>
